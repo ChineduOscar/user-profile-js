@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+   <div class="container">
+    <form id="profileForm">
+        <h2>Create Profile</h2>
+        <input type="text" id="userName" placeholder="Full Name" required>
+        <input type="email" id="userEmail" placeholder="Email Address" required>
+        
+        <label for="userImg">Upload Profile Picture:</label>
+        <input type="file" id="userImg" accept="image/*">
+        
+        <button type="submit">Generate Card</button>
+    </form>
+
+    <hr>
+
+    <div class="card" id="profileCard" style="display: none;">
+        <div class="img-container">
+            <img id="cardImg" src="" alt="Profile Preview">
+        </div>
+        <h3 id="cardName"></h3>
+        <p id="cardEmail"></p>
+    </div>
+</div>
+</body>
+</html>
